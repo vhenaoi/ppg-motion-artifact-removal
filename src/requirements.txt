@@ -1,0 +1,6 @@
+numpy>=1.27.0
+matplotlib==3.9.2
+matplotlib-inline==0.1.7
+pandas==2.2.3
+pandas-flavor==0.6.0
+scipy==1.14.1
